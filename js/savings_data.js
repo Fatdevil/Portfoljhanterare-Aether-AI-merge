@@ -1,5 +1,5 @@
 // AUTO-GENERATED FILE. DO NOT EDIT MANUALLY.
-// Uppdaterad: 2026-11-29
+// Uppdaterad: 2026-11-30
 const SAVINGS_ACCOUNTS = [
     {
         "id": "shb_rorligt",
