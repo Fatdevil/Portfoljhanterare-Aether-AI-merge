@@ -1,5 +1,5 @@
 // AUTO-GENERATED FILE — Uppdateras veckovis av calibrate_discount_curves.py
-// Senast kalibrerad: 2026-12-07
+// Senast kalibrerad: 2026-12-14
 //
 // Avdragskurvor per bank, bindningstid och belåningsgrad (LTV).
 // Avdrag = Listränta − Personlig ränta
@@ -181,7 +181,7 @@ const DISCOUNT_CURVES = {
 
 // Metadata
 const DISCOUNT_CURVES_META = {
-    lastCalibrated: "2026-12-07",
+    lastCalibrated: "2026-12-14",
     method: "playwright_auto",
     ltvLevels: [25, 30, 40, 50, 60, 70, 75, 80, 85],
     banks: ["SBAB", "Skandiabanken", "ICA Banken"],
